@@ -960,6 +960,27 @@ h2.prices-category-title {
   text-transform: uppercase;
 }
 
+.home-brand-row {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.home-brand-identity {
+  display: block;
+  width: min(100%, 24rem);
+  height: auto;
+}
+
+.home-hero .home-intro-title {
+  max-width: 24ch;
+  color: #d9a900;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  font-size: clamp(1.1rem, calc(0.95rem + 0.55vw), 1.4rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
 .home-hero-actions {
   display: flex;
   flex-wrap: wrap;
